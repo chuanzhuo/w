@@ -5,9 +5,11 @@ date: 2026-10-29 17:59:59
 price: 72.6
 img: https://img.alicdn.com/bao/uploaded/i1/16455809/O1CN01xgxmJg1smZsEZKFrJ_!!4611686018427385985-53-xy_item.heic
 tags:
-  - Switch
+  - DS4
 ---
 
+索尼ps4手柄按键不灵、卡滞、偶尔不识别、摇杆漂移，定制修复
+DS4专业维修
 
 ---
 

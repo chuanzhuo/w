@@ -5,7 +5,7 @@ date: 2026-10-29 17:59:59
 price: 72.5
 img: https://img.alicdn.com/bao/uploaded/i4/O1CN01xFDfPO1smZpFe5gZn_!!4611686018427385985-53-fleamarket.heic
 tags:
-  - Switch
+  - DS4
 ---
 
 

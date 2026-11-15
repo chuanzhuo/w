@@ -5,7 +5,7 @@ date: 2026-10-29 17:59:59
 price: 50.76
 img: https://img.alicdn.com/bao/uploaded/i4/O1CN01XHPdX41smZmJzJiKK_!!4611686018427385985-53-fleamarket.heic
 tags:
-  - Switch
+  - DS4
 ---
 PS4手柄漂移tmr维修 摇杆漂移换tmr 更换tmr摇杆 更换原装摇杆 ps4漂移 ps4霍尔摇杆  赠送免费保养 北京
 

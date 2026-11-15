@@ -1,11 +1,11 @@
 ---
 title: 火鸟主板firebird改装服务
 categories: 服务商品
-date: 2026-10-29 17:59:59
+date: 2026-11-11 17:59:59
 price: 100.6
 img: https://gw.alicdn.com/bao/uploaded/i4/16455809/O1CN01uWrVsBPNr2L2vHAO_!!4611686018427385985-0-xy_item.jpg_790x10000q50.jpg_.webp
 tags:
-  - 
+  - DS4
 ---
 火鸟主板改装服务 firebird维修 ps4手柄维修 摇杆漂移 按键失灵 加装背键 背包地图按键改微动 定制手柄改装服务 北京
 

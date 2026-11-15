@@ -5,7 +5,7 @@ date: 2026-10-29 17:59:59
 price: 71.6
 img: https://img.alicdn.com/bao/uploaded/i4/O1CN01tTi8io1smZozUHs0X_!!4611686018427385985-53-fleamarket.heic
 tags:
-  - Switch
+  - DS4
 ---
 ps4手柄换tmr摇杆 摇杆漂移 fps专用 fps类游戏ps4手柄摇杆 原装摇杆漂移
 
