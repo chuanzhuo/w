@@ -21,3 +21,5 @@ img:
 <img src="https://img.carlzeng.com:3/i/2026/06/image-20260605123612070.png" alt="淘宝扫码下单" title="淘宝扫码下单" width="200">
 <img src="https://img.carlzeng.com:3/i/2026/06/image-20260605122033888.png" alt="闲鱼扫码下单" title="闲鱼扫码下单" width="200">
 </div>
+手柄一修哥，非你不可
+我们的目标在于可以满足客户的需求，并坚持在每次交易中，皆能按时交付优质的服务。
