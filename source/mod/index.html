@@ -811,7 +811,7 @@
 <body>
     <div class="container">
         <h1>DS4/DS5手柄改装订单系统</h1>
-        <p class="subtitle">配置完成后提交订单信息给<a style="text-decoration: none; color: rgba(255,255,255,0.85);" href="/">手柄一修哥</a>微信预约(试运行期间: 顾客享优惠折扣与满减活动, 具体请+V私聊)</p>
+        <p class="subtitle">配置完成后提交订单信息给<a style="text-decoration: none; color: rgba(255,255,255,0.85);" href="/">手柄一修哥</a>微信预约(在线顾客享优惠折扣与满减活动, 具体请+V私聊)</p>
 
         <div id="message" class="message"></div>
 
@@ -834,9 +834,9 @@
             <label class="item">
                 <div class="item-left">
                     <input type="radio" name="motherboard" data-name="氦闪2主板" data-price="290" data-section="0" onchange="toggleMotherboardDesc(this); updateSelection()">
-                    <span class="item-name">氦闪2主板(26年11月中已下单,等官方发货中)</span>
+                    <span class="item-name">氦闪2主板(11月中旬已下单,官方已发货)</span>
                 </div>
-                <span class="item-price">290元</span>
+                <span class="item-price">299元</span>
             </label>
             <div class="item-desc" id="desc-helishan2">DS4手柄，8K回报，16bit摇杆，8键背键自定义(有线性扳机、震动、陀螺仪，可选配触摸板)，不带摇杆</div>
             
@@ -1019,7 +1019,7 @@
 
             <div class="shell-module">
                 <label class="item"><div class="item-left"><input type="checkbox" data-name="微动排线插座升级" data-price="50" data-section="2" onchange="toggleSocketDesc(this); toggleAccessoryImage(this, 'img-plug'); updateSelection()"><span class="item-name">微动排线插座升级</span></div><span class="item-price">50元</span></label>
-                <div class="item-desc" id="socket-desc">花明楼排线自带插座，无需选择。仅为老排线升级使用。</div>
+                <div class="item-desc" id="socket-desc">一般排线自带插座，无需选择。仅为老排线升级使用。</div>
                 <label class="item"><div class="item-left"><input type="checkbox" id="typec-checkbox" data-name="TYPEC接口制作" data-price="50" data-section="2" onchange="toggleAccessoryImage(this, 'img-typec'); updateSelection()"><span class="item-name">TYPEC接口制作</span></div><span class="item-price">50元</span></label>
                 <div class="item-desc" id="typec-notice" style="display:none;">振飞扬外壳自带TYPEC接口，无需额外制作</div>
                 <div class="item-desc" id="typec-required-notice" style="display:none;">该外壳需制作TYPEC接口，默认勾选且不可取消</div>
@@ -1044,10 +1044,10 @@
         <!-- Step 4: 选配升级 -->
         <div class="section" id="section-3">
             <div class="section-title">【选配升级】</div>
-            <div class="section-hint">以下升级配件按所选主板显示，可按需选配（可不选）</div>
+            <div class="section-hint">以下升级配件按所选主板显示，可按需选配（可不选；如遇新版不支持等会删减处理）</div>
 
             <div class="shell-module">
-                <label class="item upgrade-item" data-boards="GNS明日香主板,氦闪2主板" style="display:none;"><div class="item-left"><input type="checkbox" data-name="触摸板" data-price="60" data-section="3" onchange="toggleUpgradeOption(this)"><span class="item-name">触摸板</span></div><span class="item-price">60元</span></label>
+                <label class="item upgrade-item" data-boards="GNS明日香主板" style="display:none;"><div class="item-left"><input type="checkbox" data-name="触摸板" data-price="60" data-section="3" onchange="toggleUpgradeOption(this)"><span class="item-name">触摸板</span></div><span class="item-price">60元</span></label>
                 <label class="item upgrade-item" data-boards="GNS明日香主板,ProShock主板" style="display:none;"><div class="item-left"><input type="checkbox" data-name="显示屏" data-price="60" data-section="3" onchange="toggleUpgradeOption(this)"><span class="item-name">显示屏</span></div><span class="item-price">60元</span></label>
                 <label class="item upgrade-item" data-boards="GNS明日香主板,ProShock主板" style="display:none;"><div class="item-left"><input type="checkbox" data-name="蓝牙模块" data-price="60" data-section="3" onchange="toggleUpgradeOption(this)"><span class="item-name">蓝牙模块</span></div><span class="item-price">60元</span></label>
                 <label class="item upgrade-item" data-boards="GNS明日香主板,ProShock主板" style="display:none;"><div class="item-left"><input type="checkbox" data-name="2.4G无线模式" data-price="80" data-section="3" onchange="toggleUpgradeOption(this)"><span class="item-name">2.4G无线模式</span></div><span class="item-price">80元</span></label>
@@ -1207,7 +1207,7 @@
 
             <div class="shell-module" id="trigger-config-module" style="display:none;">
                 <div class="section-title" style="font-size:16px;margin-bottom:10px;">大微动配置选择（二选一）</div>
-                <label class="item"><div class="item-left"><input type="radio" name="trigger-config" data-name="TTC金微动" data-price="0" data-section="7" onchange="updateSelection()"><span class="item-name">TTC金微动</span></div><span class="item-price">0元</span></label>
+                <label class="item"><div class="item-left"><input type="radio" name="trigger-config" data-name="TTC金微动" data-price="0" data-section="7" onchange="updateSelection()"><span class="item-name">TTC金微动</span></div><span class="item-price">10元</span></label>
                 <label class="item"><div class="item-left"><input type="radio" name="trigger-config" data-name="自备微动" data-price="0" data-section="7" onchange="updateSelection()"><span class="item-name">自备微动</span></div><span class="item-price">0元</span></label>
             </div>
 
